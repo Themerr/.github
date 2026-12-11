@@ -18,10 +18,6 @@ It is a project organization under [LizardByte](https://github.com/LizardByte), 
 | --------------------------------------------------------------- | ---------------------------------------- | -------- |
 | [Themerr](https://github.com/Themerr/Themerr)                   | Theme song manager for Plex and Jellyfin | Active   |
 | [ThemerrDB](https://github.com/Themerr/ThemerrDB)               | Theme song database                      | Active   |
-| [Themerr-jellyfin](https://github.com/Themerr/Themerr-jellyfin) | Previous Jellyfin plugin                 | Archived |
-| [Themerr-kodi](https://github.com/Themerr/Themerr-kodi)         | Kodi add-on                              | Archived |
-
-Plex and Jellyfin users should use Themerr for new installations. Themerr-jellyfin and Themerr-kodi are archived.
 
 ## Get started
 
