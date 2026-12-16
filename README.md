@@ -38,3 +38,9 @@ See the [organization profile](profile/README.md) for repositories and project l
     </sub>
   </p>
 </div>
+
+## License
+
+LizardByte LLC's original material is available under the
+[LizardByte Source-Available License 1.0](LICENSE). Separate license and
+attribution notices govern the files and assets they identify.
